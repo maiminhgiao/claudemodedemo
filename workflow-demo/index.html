@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore → Plan → Code → Commit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>
+      Explore
+      <span class="arrow">→</span>
+      Plan
+      <span class="arrow">→</span>
+      Code
+      <span class="arrow">→</span>
+      Commit
+    </h1>
+    <p>Workflow chuẩn khi làm việc với Claude Code</p>
+  </header>
+
+  <main>
+    <div class="cards">
+
+      <div class="card explore">
+        <div class="icon">🔍</div>
+        <div class="step">Bước 1</div>
+        <h2>Explore</h2>
+        <p>Claude đọc file và tìm hiểu codebase mà không chỉnh sửa bất cứ thứ gì.</p>
+        <ul>
+          <li>Dùng Plan Mode (Shift+Tab)</li>
+          <li>Chỉ dùng read-only tools</li>
+          <li>Hiểu context trước khi hành động</li>
+        </ul>
+      </div>
+
+      <div class="card plan">
+        <div class="icon">📋</div>
+        <div class="step">Bước 2</div>
+        <h2>Plan</h2>
+        <p>Claude tạo kế hoạch hành động. Bạn review và chỉnh sửa trước khi code.</p>
+        <ul>
+          <li>Course-correct sớm nhất có thể</li>
+          <li>Đặt success criteria rõ ràng</li>
+          <li>Approve hoặc yêu cầu revise</li>
+        </ul>
+      </div>
+
+      <div class="card code">
+        <div class="icon">💻</div>
+        <div class="step">Bước 3</div>
+        <h2>Code</h2>
+        <p>Claude thực thi kế hoạch. Bạn có thể steer hoặc interrupt bất cứ lúc nào.</p>
+        <ul>
+          <li>Thêm tools (Claude in Chrome…)</li>
+          <li>Cung cấp test suite</li>
+          <li>Lưu giải pháp vào CLAUDE.md</li>
+        </ul>
+      </div>
+
+      <div class="card commit">
+        <div class="icon">✅</div>
+        <div class="step">Bước 4</div>
+        <h2>Commit</h2>
+        <p>Chạy subagent review code với "đôi mắt mới", rồi tạo commit message.</p>
+        <ul>
+          <li>Subagent không có bias của session</li>
+          <li>Claude tạo commit message theo style</li>
+          <li>Rinse and repeat!</li>
+        </ul>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <span>Anthropic · Claude Certificate Course · 2026</span>
+  </footer>
+
+</body>
+</html>
